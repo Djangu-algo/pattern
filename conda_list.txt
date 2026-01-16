@@ -1,0 +1,99 @@
+# packages in environment at /home/denys/miniconda3/envs/torch:
+#
+# Name                     Version          Build                         Channel
+_libgcc_mutex              0.1              main
+_openmp_mutex              5.1              1_gnu
+blas                       1.0              mkl
+bottleneck                 1.4.2            py312ha883a20_0
+bzip2                      1.0.8            h5eee18b_6
+ca-certificates            2025.9.9         h06a4308_0
+cuda-cudart                12.4.127         0                             nvidia
+cuda-cudart_linux-64       12.8.90          hd1a145a_0
+cuda-cupti                 12.4.127         0                             nvidia
+cuda-libraries             12.4.1           0                             nvidia
+cuda-nvrtc                 12.4.127         0                             nvidia
+cuda-nvtx                  12.4.127         0                             nvidia
+cuda-opencl                12.8.90          0                             nvidia
+cuda-runtime               12.4.1           0                             nvidia
+cuda-version               12.8             h30beaf8_3
+expat                      2.7.1            h6a678d5_0
+faiss-gpu                  1.9.0            py3.12_ha2e4562_0_cuda12.1.1  pytorch
+filelock                   3.17.0           py312h06a4308_0
+gmp                        6.3.0            h6a678d5_0
+gmpy2                      2.2.1            py312h5eee18b_0
+icu                        73.1             h6a678d5_0
+intel-openmp               2023.0.0         h9e868ea_25371
+jinja2                     3.1.6            py312h06a4308_0
+ld_impl_linux-64           2.44             h153f514_2
+libcublas                  12.4.5.8         0                             nvidia
+libcufft                   11.2.1.3         0                             nvidia
+libcufile                  1.13.1.3         0                             nvidia
+libcurand                  10.3.9.90        0                             nvidia
+libcusolver                11.6.1.9         0                             nvidia
+libcusparse                12.3.1.170       0                             nvidia
+libfaiss                   1.9.0            h4818125_0_cuda12.1.1         pytorch
+libffi                     3.4.4            h6a678d5_1
+libgcc-ng                  11.2.0           h1234567_1
+libgomp                    11.2.0           h1234567_1
+libllvm20                  20.1.8           h465586c_0
+libnpp                     12.2.5.30        0                             nvidia
+libnsl                     2.0.0            h5eee18b_0
+libnvfatbin                12.8.90          0                             nvidia
+libnvjitlink               12.4.127         0                             nvidia
+libnvjpeg                  12.3.1.117       0                             nvidia
+libstdcxx-ng               11.2.0           h1234567_1
+libuuid                    1.41.5           h5eee18b_0
+libxcb                     1.17.0           h9b100fa_0
+libxml2                    2.13.9           h2c43086_0
+libzlib                    1.3.1            hb25bd0a_0
+llvm-openmp                14.0.6           h9e868ea_0
+llvmlite                   0.44.0           py312hc1e8f15_1
+lz4-c                      1.9.4            h6a678d5_1
+markupsafe                 3.0.2            py312h5eee18b_0
+mkl                        2023.1.0         h213fc3f_46344
+mkl-service                2.4.0            py312h5eee18b_2
+mkl_fft                    1.3.11           py312h5eee18b_0
+mkl_random                 1.2.8            py312h526ad5a_0
+mpc                        1.3.1            h5eee18b_0
+mpfr                       4.2.1            h5eee18b_0
+mpmath                     1.3.0            py312h06a4308_0
+ncurses                    6.5              h7934f7d_0
+networkx                   3.5              py312h06a4308_0
+numba                      0.61.2           py312h6a678d5_0
+numexpr                    2.11.0           py312hf4471f9_0
+numpy                      1.26.4           py312hc5e2394_0
+numpy-base                 1.26.4           py312h0da6c21_0
+ocl-icd                    2.3.2            h5eee18b_1
+openssl                    3.0.18           hd6dcaed_0
+packaging                  25.0             py312h06a4308_1
+pandas                     2.3.3            py312h505adc9_0
+pip                        25.2             pyhc872135_1
+pthread-stubs              0.3              h0ce48e5_1
+python                     3.12.12          hd17a9e1_1
+python-dateutil            2.9.0post0       py312h06a4308_2
+python-tzdata              2025.2           pyhd3eb1b0_0
+pytorch                    2.5.1            py3.12_cuda12.4_cudnn9.1.0_0  pytorch
+pytorch-cuda               12.4             hc786d27_7                    pytorch
+pytorch-mutex              1.0              cuda                          pytorch
+pytz                       2025.2           py312h06a4308_0
+pyyaml                     6.0.2            py312h5eee18b_0
+readline                   8.3              hc2a1206_0
+setuptools                 80.9.0           py312h06a4308_0
+six                        1.17.0           py312h06a4308_0
+sqlite                     3.50.2           hb25bd0a_1
+sympy                      1.14.0           py312h06a4308_0
+tbb                        2021.8.0         hdb19cb5_0
+tbb-devel                  2021.8.0         hdb19cb5_0
+tk                         8.6.15           h54e0aa7_0
+torchtriton                3.1.0            py312                         pytorch
+typing_extensions          4.15.0           py312h06a4308_0
+tzdata                     2025b            h04d1e81_0
+wheel                      0.45.1           py312h06a4308_0
+xorg-libx11                1.8.12           h9b100fa_1
+xorg-libxau                1.0.12           h9b100fa_0
+xorg-libxdmcp              1.1.5            h9b100fa_0
+xorg-xorgproto             2024.1           h5eee18b_1
+xz                         5.6.4            h5eee18b_1
+yaml                       0.2.5            h7b6447c_0
+zlib                       1.3.1            hb25bd0a_0
+zstd                       1.5.7            h11fc155_0

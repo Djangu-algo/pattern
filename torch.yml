@@ -1,0 +1,12 @@
+name: torch
+channels:
+  - defaults
+dependencies:
+  - python=3.12
+  - numba
+  - pandas
+  - numpy
+  - faiss-gpu
+  - pytorch-cuda
+  - pytorch
+prefix: /home/denys/miniconda3/envs/torch

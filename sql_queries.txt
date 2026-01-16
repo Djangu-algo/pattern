@@ -1,0 +1,13 @@
+SELECT
+    datetime::DATE AS "Date",
+    round(open::numeric, 2) AS "Open",
+    round(high::numeric, 2) AS "High",
+    round(low::numeric, 2) AS "Low",
+    round(close::numeric, 2) AS "Close"
+FROM
+    public.pricehistory
+WHERE
+    symbol='XLY'
+ORDER BY datetime ASC;
+
+
